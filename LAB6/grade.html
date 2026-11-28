@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Page metadata and external stylesheet link -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grade Calculator</title>
+  <link rel="stylesheet" href="grade.css">
+</head>
+<body>
+  <div class="calculator-box">
+    <h2>Student Grade Calculator</h2>
+
+    <!-- Prevent default form submission so the result stays on the page -->
+    <form name="gradeForm" onsubmit="return checkMark()">
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+      </div>
+
+      <div class="form-group">
+        <label for="mark">Mark (0-100):</label>
+        <input type="text" id="mark" name="mark">
+      </div>
+
+      <div class="button-row">
+        <button type="submit">Check Grade</button>
+        <!-- Random Mark button to generate a whole number from 0 to 100 -->
+        <button type="button" id="randomMarkBtn" onclick="setRandomMark()">Random Mark</button>
+      </div>
+    </form>
+
+    <!-- Grade result and timestamp display -->
+    <p id="result"></p>
+    <p id="checkedTime"></p>
+
+    <!-- Grade table button and container -->
+    <button type="button" onclick="showTable()">Show Grade Table</button>
+    <div id="tableContainer"></div>
+  </div>
+
+  <!-- External JavaScript file -->
+  <script src="grade.js"></script>
+</body>
+</html>
