@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Quiz Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <!-- Header -->
+    <header>
+      <h1>Dynamic Quiz Application</h1>
+      <div class="timer-box">
+        Time Remaining: <span id="timer">15</span>s
+      </div>
+    </header>
+
+    <!-- Start Screen -->
+    <div id="start-screen">
+      <p>Test your knowledge! Click the button below to start the quiz.</p>
+      <button id="start-btn" onclick="startQuiz()">Start Quiz</button>
+    </div>
+
+    <!-- Quiz Content -->
+    <div id="quiz-box" class="hidden">
+      <div class="question-header">
+        <span id="question-number">Question 1</span>
+      </div>
+      <h2 id="question-text">Question goes here</h2>
+
+      <div id="options-container" class="options-grid">
+        <!-- Options generated dynamically -->
+      </div>
+
+      <!-- Real-time Feedback -->
+      <div id="feedback" class="feedback hidden"></div>
+
+      <!-- Navigation -->
+      <button id="next-btn" class="hidden" onclick="nextQuestion()">Next Question</button>
+    </div>
+
+    <!-- Footer / Final Score -->
+    <footer id="score-footer" class="hidden">
+      <h2>Quiz Completed!</h2>
+      <p id="score-text">Your Score: 0 / 0</p>
+      <button onclick="startQuiz()">Restart Quiz</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
