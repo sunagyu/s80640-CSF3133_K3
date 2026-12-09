@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+  <!-- Fixed Left Side Navigation -->
+  <nav class="sidenav" aria-label="Primary Navigation">
+    <div class="sidenav-brand">KampusFit</div>
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main Content Offset From Side Navigation -->
+  <div class="main-wrapper">
+    <!-- Banner with Semi-Transparent Overlay Text -->
+    <header class="hero-banner">
+      <img src="static/banner2.jpg" alt="Students exercising together in a campus fitness studio">
+      <div class="hero-overlay">
+        <h1>KampusFit Club</h1>
+        <p>Move stronger, build healthy habits, and train together on campus.</p>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit is a student-run fitness community welcoming beginners and regular athletes alike.
+        We host group conditioning, mobility sessions, outdoor runs, and friendly weekend challenges
+        designed around student schedules.
+      </p>
+    </section>
+
+    <!-- Coach Profile Card Section -->
+    <section id="coach" class="section coach-section">
+      <h2>Meet Your Coach</h2>
+      <div class="profile-card">
+        <img src="static/coach.jpg" alt="Portrait of Coach Kim Tae Hyung" class="profile-img">
+        <div class="profile-details">
+          <h3>Kim Tae Hyung</h3>
+          <p class="profile-title">Head Strength &amp; Conditioning Coach</p>
+          <p class="profile-bio">
+            Certified group fitness trainer with six years of experience helping university students
+            build stamina, proper lifting form, and sustainable weekly workout routines.
+          </p>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+          <button type="button" id="contact-coach-btn" class="contact-btn">Contact Coach</button>
+          <p id="coach-contact-info" class="contact-note" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join Section: Progress Bar & Form on Image -->
+    <section id="join" class="join-section">
+      <div class="join-bg">
+        <img src="static/join-bg.jpg" alt="Gym weights and training mat background" class="join-bg-img">
+        <div class="join-scrim">
+          <div class="form-card">
+            <h2>Become a Member</h2>
+
+            <!-- Form Completion Progress Bar -->
+            <div class="progress-wrapper">
+              <div class="progress-header">
+                <span>Form Completion</span>
+                <span id="form-progress-text">0%</span>
+              </div>
+              <div class="progress-track">
+                <div id="form-progress-bar" class="progress-fill"></div>
+              </div>
+              <p id="form-ready-msg" class="ready-msg" aria-live="polite"></p>
+            </div>
+
+            <!-- Membership Sign-Up Form -->
+            <form id="membership-form">
+              <div class="form-group">
+                <label for="member-name">Full Name</label>
+                <input type="text" id="member-name" name="member-name" class="track-field" required>
+              </div>
+
+              <div class="form-group">
+                <label for="member-email">Email Address</label>
+                <input type="email" id="member-email" name="member-email" class="track-field" required>
+              </div>
+
+              <div class="form-group">
+                <label for="member-phone">Phone Number</label>
+                <input type="tel" id="member-phone" name="member-phone" class="track-field" required>
+              </div>
+
+              <div class="form-group">
+                <label for="preferred-activity">Preferred Activity</label>
+                <select id="preferred-activity" name="preferred-activity" class="track-field" required>
+                  <option value="">-- Select an activity --</option>
+                  <option value="Strength & Conditioning">Strength &amp; Conditioning</option>
+                  <option value="HIIT & Cardio">HIIT &amp; Cardio</option>
+                  <option value="Yoga & Mobility">Yoga &amp; Mobility</option>
+                  <option value="Campus Running Group">Campus Running Group</option>
+                </select>
+              </div>
+
+              <button type="submit" class="submit-btn">Submit Registration</button>
+              <p id="form-submit-status" class="submit-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- External Script -->
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
