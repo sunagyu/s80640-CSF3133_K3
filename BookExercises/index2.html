@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderlust Log — Travel Blog</title>
+  <link rel="stylesheet" href="styless.css" />
+</head>
+<body>
+
+  <!-- 3. Side Navigation -->
+  <nav class="sidenav" aria-label="Side Navigation">
+    <div class="brand-mark">WL</div>
+    <a href="#hero">Home</a>
+    <a href="#slideshow">Gallery</a>
+    <a href="#progress">Milestones</a>
+    <a href="#profile">Author</a>
+    <a href="#faq">Travel FAQ</a>
+    <a href="#signup">Join</a>
+  </nav>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-content">
+
+    <!-- 1. Transparent Image Text (Hero Banner) -->
+    <header id="hero" class="hero-section">
+      <div class="hero-overlay">
+        <h1>Wanderlust Log</h1>
+        <p>Stories, routes, and slow-travel guides across Southeast Asia and beyond.</p>
+        <a href="#slideshow" class="cta-btn">Explore Destinations</a>
+      </div>
+    </header>
+
+    <!-- 4. Automatic Slideshow -->
+    <section id="slideshow" class="content-section">
+      <h2>Featured Destinations</h2>
+      <p class="section-subtitle">Transitions automatically every 4 seconds, or use the controls.</p>
+
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img src="https://picsum.photos/id/1015/1200/550" alt="Misty mountain river valley" />
+          <div class="caption">01 / 03 — Highland Valleys &amp; Morning Mist</div>
+        </div>
+
+        <div class="slide fade">
+          <img src="https://picsum.photos/id/1018/1200/550" alt="Coastal cliffs and ocean waves" />
+          <div class="caption">02 / 03 — Rugged Coastlines &amp; Horizon Trails</div>
+        </div>
+
+        <div class="slide fade">
+          <img src="https://picsum.photos/id/1036/1200/550" alt="Snowy pine forest path" />
+          <div class="caption">03 / 03 — Quiet Evergreen Ridge Walks</div>
+        </div>
+
+        <button type="button" class="prev" id="prevSlide" aria-label="Previous slide">&#10094;</button>
+        <button type="button" class="next" id="nextSlide" aria-label="Next slide">&#10095;</button>
+      </div>
+
+      <div class="dots-container" id="slideDots">
+        <span class="dot" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+      </div>
+    </section>
+
+    <!-- 6. Progress Bar -->
+    <section id="progress" class="content-section alt-bg">
+      <h2>2026 Expedition Progress</h2>
+      <p class="section-subtitle">Tracking completed field guides and published itineraries.</p>
+
+      <div class="progress-card">
+        <div class="progress-header">
+          <span>Annual Travel Guide Goal</span>
+          <span id="progressText">0%</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75">
+          <div class="progress-fill" id="progressBar" data-target="75"></div>
+        </div>
+        <div class="progress-actions">
+          <button type="button" class="secondary-btn" id="boostProgressBtn">Log New Trip (+5%)</button>
+          <button type="button" class="secondary-btn outline" id="resetProgressBtn">Reset (75%)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Profile Card -->
+    <section id="profile" class="content-section">
+      <h2>About the Writer</h2>
+
+      <div class="profile-card">
+        <img src="https://picsum.photos/id/1005/300/300" alt="Portrait of Ahmad Nur Arif" class="profile-avatar" />
+        <div class="profile-info">
+          <h3>Ahmad Nur Arif</h3>
+          <p class="profile-role">Travel Photographer &amp; Frontend Tinkerer</p>
+          <p class="profile-bio">
+            Documenting walkable neighborhoods, local markets, and budget-friendly train routes
+            while experimenting with clean web interfaces.
+          </p>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Collapsible Section -->
+    <section id="faq" class="content-section alt-bg">
+      <h2>Travel Notes &amp; FAQ</h2>
+      <p class="section-subtitle">Click any topic below to expand or collapse details.</p>
+
+      <div class="accordion">
+        <button type="button" class="accordion-btn" aria-expanded="false">
+          <span>How do you pack for multi-week trips with one backpack?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>
+            Stick to a neutral color palette so every top pairs with every bottom, pack quick-dry
+            layers, and use compression cubes to keep gear organized.
+          </p>
+        </div>
+
+        <button type="button" class="accordion-btn" aria-expanded="false">
+          <span>Do you plan every day in advance?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>
+            Only anchor bookings (like trains, ferries, or first-night stays) are locked in early.
+            Afternoons stay flexible for weather, cafes, and local recommendations.
+          </p>
+        </div>
+
+        <button type="button" class="accordion-btn" aria-expanded="false">
+          <span>Can I suggest a destination for a future guide?</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>
+            Yes! Use the sign-up form below to join the dispatch list and send along your favorite
+            spots.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Form on Image -->
+    <section id="signup" class="form-image-section">
+      <div class="form-image-overlay">
+        <form class="signup-form" id="newsletterForm">
+          <h2>Get Weekly Trip Dispatches</h2>
+          <p>Sign up for new routes, photo notes, and seasonal guides.</p>
+
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Enter your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <button type="submit" class="submit-btn">Subscribe Now</button>
+          <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Wanderlust Log — Lab Exercise 7 (CSF3133).</p>
+    </footer>
+
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
