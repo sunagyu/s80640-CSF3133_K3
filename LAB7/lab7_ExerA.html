@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoKampus Volunteer Day</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+  <!--
+    Error 1 (Line 7): .banner had position: static; instead of position: relative;, so .banner-text was not anchored to the banner.
+    Error 2 (Line 10): .banner-text was missing left: 50%;.
+    Error 3 (Line 10): .banner-text had broken CSS declaration formatting and opaque rgb(0, 0, 0) instead of semi-transparent rgba(0, 0, 0, 0.6).
+    Error 4 (Line 34): getElementsByClassName("slides") used "slides" instead of "slide".
+    Error 5 (Line 39): slides[slideIndex] used 1-based indexing instead of 0-based indexing (slides[slideIndex - 1]).
+    Error 6 (Line 40): setTimeout(showSlides(), 3000) called showSlides() immediately instead of passing a callback function.
+    Error 7 (Line 44): getElementById("Join") had an uppercase "J" instead of matching id="join".
+    Error 8 (Line 47): style.width = progress lacked the "%" unit.
+    Error 9 (Line 50): querySelector("collapsible") missed the class dot "." and did not select all FAQ items.
+    Error 10 (Line 53): if (panel.style.display = "block") used assignment "=" instead of comparison "===".
+  -->
+
+  <!-- Side Navigation -->
+  <nav class="sidenav" aria-label="Page Sections">
+    <a href="#top-banner">Banner &amp; Gallery</a>
+    <a href="#registration-section">Registration</a>
+    <a href="#faq-section">FAQ</a>
+  </nav>
+
+  <!-- Main Page Container -->
+  <div class="page-content">
+    <!-- Banner Section -->
+    <header id="top-banner" class="banner">
+      <img src="static/banner.jpg" alt="Students cleaning the beach">
+      <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </header>
+
+    <!-- Slideshow Section -->
+    <section class="slideshow-section" aria-label="Event Highlights Slideshow">
+      <div class="slide"><img src="static/photo1.jpg" alt="Beach clean-up"></div>
+      <div class="slide"><img src="static/photo2.jpg" alt="Tree planting"></div>
+      <div class="slide"><img src="static/photo3.jpg" alt="Recycling booth"></div>
+    </section>
+
+    <!-- Volunteer Registration Progress Section -->
+    <section id="registration-section" class="registration-section">
+      <h2>Volunteer Registration Progress</h2>
+      <div class="progress-container">
+        <div class="progress-bar" id="bar"></div>
+      </div>
+      <p id="progress-label">0%</p>
+      <p id="status-message" aria-live="polite"></p>
+      <div class="button-group">
+        <button type="button" id="join">Join as Volunteer</button>
+        <button type="button" id="reset">Reset</button>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions Section -->
+    <section id="faq-section" class="faq-section">
+      <h2>Frequently Asked Questions</h2>
+
+      <button type="button" class="collapsible">Who can join?</button>
+      <div class="content"><p>All UMT students are welcome.</p></div>
+
+      <button type="button" class="collapsible">Do I need to bring my own gloves or tools?</button>
+      <div class="content"><p>Basic clean-up gloves, trash bags, and planting tools will be provided at the check-in booth.</p></div>
+
+      <button type="button" class="collapsible">Will volunteers receive e-certificates or merit points?</button>
+      <div class="content"><p>Yes, registered participants who complete the session will receive an e-certificate and co-curricular merit points.</p></div>
+    </section>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="lab7_ExerA.js"></script>
+</body>
+</html>
