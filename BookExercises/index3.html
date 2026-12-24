@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FutureTech Solutions — IT Consulting</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom FutureTech Branding -->
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80">
+
+  <!-- Navigation Bar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-ft-dark sticky-top border-bottom border-ft-subtle">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#home">
+        <!-- Custom SVG Logo -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#0ea5e9"/>
+          <path d="M9 11H23V14.5H13V16.5H20V20H13V24H9V11Z" fill="#090d16"/>
+        </svg>
+        <span>FutureTech <span class="text-ft-accent">Solutions</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-ft-accent text-dark fw-semibold px-3 ms-lg-2" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. Home Page / Hero Section -->
+  <header id="home" class="hero-section py-5">
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <span class="badge rounded-pill bg-ft-badge text-ft-accent mb-3 px-3 py-2">IT Consulting Startup</span>
+          <h1 class="display-4 fw-bold text-white mb-3">
+            Practical IT Architecture for Fast-Moving Teams
+          </h1>
+          <p class="lead text-ft-muted mb-4">
+            FutureTech Solutions helps startups and organizations modernize infrastructure, harden security,
+            and ship reliable software without unnecessary overhead.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#services" class="btn btn-ft-accent btn-lg text-dark fw-semibold px-4">Explore Services</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg px-4">Request Consultation</a>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="card bg-ft-card border-ft-subtle shadow-lg">
+            <div class="card-body p-4">
+              <h2 class="h5 text-white fw-bold mb-3">Company Highlights</h2>
+              <div class="row g-3 text-center">
+                <div class="col-6">
+                  <div class="p-3 rounded bg-ft-surface">
+                    <div class="h3 fw-bold text-ft-accent mb-0">99.95%</div>
+                    <small class="text-ft-muted">Target Uptime SLA</small>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="p-3 rounded bg-ft-surface">
+                    <div class="h3 fw-bold text-ft-accent mb-0">&lt; 2h</div>
+                    <small class="text-ft-muted">Incident Response</small>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="p-3 rounded bg-ft-surface">
+                    <div class="h3 fw-bold text-ft-accent mb-0">40%</div>
+                    <small class="text-ft-muted">Avg. Cloud Savings</small>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="p-3 rounded bg-ft-surface">
+                    <div class="h3 fw-bold text-ft-accent mb-0">24/7</div>
+                    <small class="text-ft-muted">Monitoring Ready</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. About Page / Mission Section -->
+  <section id="about" class="py-5 bg-ft-surface border-top border-bottom border-ft-subtle">
+    <div class="container py-4">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <span class="text-ft-accent fw-semibold text-uppercase small">About FutureTech</span>
+          <h2 class="h1 fw-bold text-white mt-1 mb-3">Engineering Clarity Over Complexity</h2>
+          <p class="text-ft-muted mb-3">
+            Founded as a specialized IT consulting startup, FutureTech Solutions partners with growing
+            businesses that need senior-level systems guidance—from legacy migrations to automated CI/CD pipelines.
+          </p>
+          <p class="text-ft-muted mb-0">
+            <strong class="text-white">Our Mission:</strong> Deliver resilient, cost-predictable, and secure
+            technology foundations so your team can focus on customers rather than firefighting.
+          </p>
+        </div>
+        <div class="col-lg-6">
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <div class="p-4 rounded bg-ft-card border-ft-subtle h-100">
+                <h3 class="h6 text-white fw-bold">Vendor-Neutral Advice</h3>
+                <p class="small text-ft-muted mb-0">Recommendations tailored to your budget and workload, not lock-in quotas.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-4 rounded bg-ft-card border-ft-subtle h-100">
+                <h3 class="h6 text-white fw-bold">Security by Default</h3>
+                <p class="small text-ft-muted mb-0">Zero-trust access, automated backups, and clear audit documentation.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-4 rounded bg-ft-card border-ft-subtle h-100">
+                <h3 class="h6 text-white fw-bold">Measurable Outcomes</h3>
+                <p class="small text-ft-muted mb-0">Transparent roadmaps with latency, cost, and reliability benchmarks.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-4 rounded bg-ft-card border-ft-subtle h-100">
+                <h3 class="h6 text-white fw-bold">Knowledge Transfer</h3>
+                <p class="small text-ft-muted mb-0">Runbooks and hands-on handover so internal staff stay independent.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Services Page Section -->
+  <section id="services" class="py-5">
+    <div class="container py-4">
+      <div class="text-center max-w-2xl mx-auto mb-5">
+        <span class="text-ft-accent fw-semibold text-uppercase small">What We Offer</span>
+        <h2 class="h1 fw-bold text-white mt-1">Consulting Services</h2>
+        <p class="text-ft-muted">Modular engagements built for startups, SMBs, and campus spin-offs.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 bg-ft-card border-ft-subtle">
+            <div class="card-body p-4">
+              <div class="service-num mb-3">01</div>
+              <h3 class="h5 text-white fw-bold">Cloud &amp; DevOps</h3>
+              <p class="text-ft-muted small mb-0">
+                Container orchestration, Infrastructure-as-Code, CI/CD automation, and cloud cost optimization.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 bg-ft-card border-ft-subtle">
+            <div class="card-body p-4">
+              <div class="service-num mb-3">02</div>
+              <h3 class="h5 text-white fw-bold">Cybersecurity Audits</h3>
+              <p class="text-ft-muted small mb-0">
+                IAM reviews, vulnerability assessments, endpoint hardening, and incident readiness playbooks.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 bg-ft-card border-ft-subtle">
+            <div class="card-body p-4">
+              <div class="service-num mb-3">03</div>
+              <h3 class="h5 text-white fw-bold">Data &amp; Systems</h3>
+              <p class="text-ft-muted small mb-0">
+                Relational database tuning, API integration, ERP/CRM architecture, and zero-downtime migrations.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 bg-ft-card border-ft-subtle">
+            <div class="card-body p-4">
+              <div class="service-num mb-3">04</div>
+              <h3 class="h5 text-white fw-bold">vCTO Advisory</h3>
+              <p class="text-ft-muted small mb-0">
+                Architecture roadmaps, vendor evaluation, hiring technical reviews, and compliance planning.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Contact Page / Inquiry Form Section -->
+  <section id="contact" class="py-5 bg-ft-surface border-top border-ft-subtle">
+    <div class="container py-4">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <span class="text-ft-accent fw-semibold text-uppercase small">Get in Touch</span>
+          <h2 class="h1 fw-bold text-white mt-1 mb-3">Start a Conversation</h2>
+          <p class="text-ft-muted mb-4">
+            Tell us about your current stack, timeline, or bottleneck. We reply within one business day.
+          </p>
+          <ul class="list-unstyled text-ft-muted small d-grid gap-2">
+            <li><strong class="text-white">Email:</strong> hello@futuretechsolutions.example</li>
+            <li><strong class="text-white">Hours:</strong> Mon–Fri, 9:00 AM – 6:00 PM (+08)</li>
+            <li><strong class="text-white">Engagement:</strong> Remote &amp; On-Site Workshops</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="card bg-ft-card border-ft-subtle shadow">
+            <div class="card-body p-4 p-md-5">
+              <form id="inquiryForm" class="needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="clientName" class="form-label text-white">Full Name</label>
+                    <input type="text" class="form-control bg-ft-input text-white border-ft-subtle" id="clientName" required>
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="clientEmail" class="form-label text-white">Work Email</label>
+                    <input type="email" class="form-control bg-ft-input text-white border-ft-subtle" id="clientEmail" required>
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="companyName" class="form-label text-white">Company</label>
+                    <input type="text" class="form-control bg-ft-input text-white border-ft-subtle" id="companyName">
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="serviceTopic" class="form-label text-white">Service Needed</label>
+                    <select class="form-select bg-ft-input text-white border-ft-subtle" id="serviceTopic" required>
+                      <option value="" selected disabled>Choose a service...</option>
+                      <option value="Cloud & DevOps">Cloud &amp; DevOps</option>
+                      <option value="Cybersecurity Audits">Cybersecurity Audits</option>
+                      <option value="Data & Systems">Data &amp; Systems</option>
+                      <option value="vCTO Advisory">vCTO Advisory</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a service.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="projectMessage" class="form-label text-white">Project Details</label>
+                    <textarea class="form-control bg-ft-input text-white border-ft-subtle" id="projectMessage" rows="4" required></textarea>
+                    <div class="invalid-feedback">Please share a brief summary of your inquiry.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-ft-accent text-dark fw-semibold px-4 py-2">
+                      Send Inquiry
+                    </button>
+                  </div>
+                </div>
+
+                <div id="formAlert" class="alert alert-info mt-4 mb-0 d-none" role="alert"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 bg-ft-dark text-center text-ft-muted small">
+    <div class="container">
+      &copy; <span id="year"></span> FutureTech Solutions. Built with Bootstrap 5.
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS & Custom Script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
