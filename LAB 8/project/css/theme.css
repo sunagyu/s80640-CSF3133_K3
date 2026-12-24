@@ -1,0 +1,112 @@
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.bg-brand-dark {
+  background-color: var(--brand-dark);
+}
+
+.bg-brand-sand {
+  background-color: var(--brand-sand);
+}
+
+.btn-resort-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #1B262C;
+}
+
+.btn-resort-accent:hover,
+.btn-resort-accent:focus {
+  background-color: #DDA032;
+  border-color: #DDA032;
+  color: #1B262C;
+}
+
+.hero-slide {
+  min-height: 460px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(120deg, rgba(11, 60, 73, 0.88), rgba(14, 116, 144, 0.72));
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(120deg, rgba(11, 60, 73, 0.9), rgba(242, 181, 68, 0.45));
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(120deg, rgba(15, 58, 72, 0.92), rgba(14, 116, 144, 0.65));
+}
+
+.hero-content {
+  padding: 5.5rem 1rem;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.section-heading {
+  position: relative;
+  display: inline-block;
+  color: var(--brand-dark);
+}
+
+.section-heading::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin-top: 8px;
+  background-color: var(--brand-accent);
+}
+
+.section-heading-center::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-visual {
+  background-color: var(--brand-sand);
+  border: 1px solid #E5DCCB;
+}
+
+.room-thumb {
+  height: 170px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-thumb-garden {
+  background-image: linear-gradient(135deg, #2A9D8F, #0E7490);
+}
+
+.room-thumb-sea {
+  background-image: linear-gradient(135deg, #F2B544, #0E7490);
+}
+
+.room-thumb-chalet {
+  background-image: linear-gradient(135deg, #7FB3C8, #0B3C49);
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+section[id],
+header[id] {
+  scroll-margin-top: 72px;
+}
